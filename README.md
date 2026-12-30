@@ -88,4 +88,4 @@ Criado por [Luís Flávio Morais](https://github.com/LuisFlavioRM), desenvolvedo
 
 ## Contato
 
-[GitHub](https://github.com/LuisFlavioRM) · [LinkedIn](https://www.linkedin.com/in/lu%C3%ADs-fl%C3%A1vio-reis-de-morais-b390a7227/) · [lf_reismorais@outlook.com](mailto:lf_reismorais@outlook.com)
+[GitHub](https://github.com/LuisFlavioRM) · [LinkedIn](https://www.linkedin.com/in/luisflaviormorais/) · [lf_reismorais@outlook.com](mailto:lf_reismorais@outlook.com)
