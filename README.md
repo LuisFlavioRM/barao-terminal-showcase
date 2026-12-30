@@ -42,7 +42,7 @@ Um daemon supervisor monitora a saúde dos workers e identifica automaticamente 
 </p>
 
 **AI Hub Universal e Memória por Projeto**
-Central unificada para configurar hooks de telemetria, acompanhar consumo real de tokens e janela de contexto, sincronizar skills, regras e servidores MCP entre **Claude Code**, **Codex** e **Antigravity** — integrada à **Memória por Projeto (SQLite FTS5)**, ponte confinada com **Obsidian** e **Passar Bastão** em 1 clique entre agentes.
+Central unificada para configurar hooks de telemetria, acompanhar consumo real de tokens e janela de contexto, sincronizar skills, regras e servidores MCP entre **Claude Code**, **Codex** e **Antigravity**, integrada à **Memória por Projeto (SQLite FTS5)**, ponte confinada com **Obsidian** e **Passar Bastão** em 1 clique entre agentes.
 
 <p align="center">
   <img src="screenshots/07-ai-hub.png" width="49%" alt="AI Hub Universal para Claude Code, Antigravity e Codex" />
@@ -84,7 +84,7 @@ Disponível como app desktop nativo para **Windows (`.exe`)** e **Linux (`.deb`)
 
 ## Sobre o projeto
 
-Criado por [Luís Flávio Morais](https://github.com/LuisFlavioRM), desenvolvedor de software focado em backend, mobile, banco de dados e ferramentas para produtividade de engenharia. O Barão Terminal nasceu da necessidade prática de operar múltiplos terminais, worktrees e agentes de IA em um único cockpit local-first.
+Criado por [Luís Flávio Morais](https://github.com/LuisFlavioRM), desenvolvedor de software focado em backend, mobile, banco de dados e ferramentas para produtividade de engenharia. O Barão Terminal nasceu da necessidade prática de operar múltiplos terminais, worktrees e agentes de IA em um único cockpit local-first. O nome é uma marca pessoal: "Barão" é como meus amigos me chamam e como muitas pessoas também chamam o meu avô.
 
 ## Contato
 
